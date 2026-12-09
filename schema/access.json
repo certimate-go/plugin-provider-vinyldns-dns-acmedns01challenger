@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vinyldns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accessKey",
+        "valueType": "secret",
+        "labelKey": "plugin.vinyldns-dns.access.accessKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "secretKey",
+        "valueType": "secret",
+        "labelKey": "plugin.vinyldns-dns.access.secretKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "host",
+        "valueType": "text",
+        "labelKey": "plugin.vinyldns-dns.access.host",
+        "required": true
+      }
+    ]
+  }
+}

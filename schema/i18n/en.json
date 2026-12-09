@@ -1,0 +1,9 @@
+{
+  "plugin.vinyldns-dns.name": "VinylDNS",
+  "plugin.vinyldns-dns.description": "ACME DNS-01 via VinylDNS.",
+  "plugin.vinyldns-dns.access.accessKey": "The VinylDNS API key",
+  "plugin.vinyldns-dns.access.secretKey": "The VinylDNS API Secret key",
+  "plugin.vinyldns-dns.access.host": "The VinylDNS API URL",
+  "plugin.vinyldns-dns.config.quoteValue": "Adds quotes around the TXT record value",
+  "plugin.vinyldns-dns.config.httpTimeout": "API request timeout in seconds"
+}

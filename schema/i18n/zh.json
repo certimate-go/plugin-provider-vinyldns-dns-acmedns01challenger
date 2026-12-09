@@ -1,0 +1,9 @@
+{
+  "plugin.vinyldns-dns.name": "VinylDNS",
+  "plugin.vinyldns-dns.description": "通过 VinylDNS 完成 ACME DNS-01 验证。",
+  "plugin.vinyldns-dns.access.accessKey": "访问 密钥",
+  "plugin.vinyldns-dns.access.secretKey": "密钥 密钥",
+  "plugin.vinyldns-dns.access.host": "主机",
+  "plugin.vinyldns-dns.config.quoteValue": "引号 值",
+  "plugin.vinyldns-dns.config.httpTimeout": "HTTP 超时"
+}

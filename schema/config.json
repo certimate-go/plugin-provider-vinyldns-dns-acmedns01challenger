@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vinyldns-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "quoteValue",
+        "valueType": "text",
+        "labelKey": "plugin.vinyldns-dns.config.quoteValue"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.vinyldns-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
